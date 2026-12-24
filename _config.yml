@@ -1,0 +1,2 @@
+# Jekyll leaves out folders that start with a dot; Apple looks for the app link file in this one.
+include: [".well-known"]

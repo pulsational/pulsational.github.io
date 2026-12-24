@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["55DK4KHM6K.com.plusmon.recipecost"],
+        "components": [
+          { "/": "/recipe/", "#": "rc*", "comment": "A recipe shared from Recipe Cost. Everything else of this site stays in the browser." }
+        ]
+      }
+    ]
+  }
+}
